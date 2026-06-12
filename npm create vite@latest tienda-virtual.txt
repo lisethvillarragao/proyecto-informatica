@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooa Fashion</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <div class="lado-izquierdo">
+            <h1>ROOA</h1>
+            <p>
+                Descubre tu estilo perfecto ✨ <br>
+                Moda moderna, elegante y juvenil.
+            </p>
+        </div>
+
+        <div class="login-box">
+
+            <h2>Iniciar Sesión</h2>
+
+            <form>
+
+                <input type="email" placeholder="Correo electrónico" required>
+
+                <input type="password" placeholder="Contraseña" required>
+
+                <select>
+                    <option>¿Qué estilo prefieres?</option>
+                    <option>Coquette</option>
+                    <option>Casual</option>
+                    <option>Y2K</option>
+                    <option>Elegante</option>
+                </select>
+
+                <button type="submit">
+                    Entrar
+                </button>
+
+            </form>
+
+            <p class="registro">
+                ¿No tienes cuenta?
+                <a href="#">Regístrate</a>
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROOA Fashion</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+
+        <div class="logo">
+            ROOA
+        </div>
+
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#">Mujer</a>
+            <a href="#">Tendencias</a>
+            <a href="#">Ofertas</a>
+            <a href="#">Carrito 🛒</a>
+        </nav>
+
+    </header>
+
+    <section class="hero">
+
+        <div class="hero-texto">
+
+            <h1>
+                NUEVA COLECCIÓN
+            </h1>
+
+            <p>
+                Moda moderna, femenina y elegante ✨
+            </p>
+
+            <button>
+                Comprar ahora
+            </button>
+
+        </div>
+
+    </section>
+
+    <section class="productos">
+
+        <h2>Productos Destacados</h2>
+
+        <div class="contenedor-productos">
+
+            <div class="card">
+
+                <img src="https://i.pinimg.com/736x/4d/9d/1c/4d9d1cb7c6e1f8e0d3dbdfb83b9d6f43.jpg">
+
+                <h3>Top Rosa Pastel</h3>
+
+                <p>$79.900</p>
+
+                <button>Agregar al carrito</button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://i.pinimg.com/736x/74/92/64/749264f91bca7e0c68c4d5e73c9f4d8f.jpg">
+
+                <h3>Vestido Elegante</h3>
+
+                <p>$129.900</p>
+
+                <button>Agregar al carrito</button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://i.pinimg.com/736x/d4/6f/1e/d46f1e1c62a0b95c1f20b97d4bbbc1d5.jpg">
+
+                <h3>Chaqueta Coquette</h3>
+
+                <p>$159.900</p>
+
+                <button>Agregar al carrito</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+</html>
